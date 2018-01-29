@@ -63,7 +63,7 @@ public class MyQASystem extends AbstractQASystem{
 }
 ```
 
-Then you have to chane the following [line 40](https://github.com/dice-group/GerbilQA-Benchmarking-Template/blob/master/src/main/java/org/dice/webservice/GerbilQABenchmarking.java#L40) in the [GerbilQABenchmarking](https://github.com/dice-group/GerbilQA-Benchmarking-Template/blob/master/src/main/java/org/dice/webservice/GerbilQABenchmarking.java) Class
+Then you have to change the following [line 40](https://github.com/dice-group/GerbilQA-Benchmarking-Template/blob/master/src/main/java/org/dice/webservice/GerbilQABenchmarking.java#L40) in the [GerbilQABenchmarking](https://github.com/dice-group/GerbilQA-Benchmarking-Template/blob/master/src/main/java/org/dice/webservice/GerbilQABenchmarking.java) Class
 
 to 
 ```java
