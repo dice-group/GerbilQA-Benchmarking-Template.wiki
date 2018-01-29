@@ -37,7 +37,7 @@ public class MyQASystem extends AbstractQASystem{
        //Where as MySystem represents your actual System
        private MySystem system = new MySystem();
 
-        Override
+        @Override
 	public AnswerContainer retrieveAnswers(String question, String lang) {
 		//Create an empty container for your answers
 		AnswerContainer answers = new AnswerContainer();
