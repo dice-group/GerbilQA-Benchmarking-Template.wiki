@@ -19,7 +19,6 @@ This `AnswerContainer` consists of tree objects.
 2. The answer type (Boolean, Number, Resource (URI), Date) of the answers. (e.g. if your answer is true it is Boolean)
 3. The answers as a Set of Strings. (If your answer is a boolean it is simply the string representation of it (e.g. 'true')
 
-
 There is already an example class you can look at: [ExampleQASystem](https://github.com/dice-group/GerbilQA-Benchmarking-Template/blob/master/src/main/java/org/dice/qa/impl/ExampleQASystem.java)
 
 Another Example is the following:
@@ -62,4 +61,11 @@ public class MyQASystem extends AbstractQASystem{
 		return answers;
 }
 }
+```
+
+Then you have to chane the following [line 40](https://github.com/dice-group/GerbilQA-Benchmarking-Template/blob/master/src/main/java/org/dice/webservice/GerbilQABenchmarking.java#L40) in the [GerbilQABenchmarking](https://github.com/dice-group/GerbilQA-Benchmarking-Template/blob/master/src/main/java/org/dice/webservice/GerbilQABenchmarking.java) Class
+
+to 
+```java
+system = new MyQASystem();
 ```
